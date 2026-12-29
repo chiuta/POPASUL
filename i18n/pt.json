@@ -1,0 +1,61 @@
+{
+ "tagline": "parques de campismo e de caravanas",
+ "singular": "Paragem",
+ "fields": {
+  "tourism": "Tipo",
+  "tents": "Tendas",
+  "caravans": "Caravanas",
+  "drinking_water": "Água potável",
+  "toilets": "Casas de banho",
+  "shower": "Duche",
+  "power_supply": "Eletricidade",
+  "fee": "Pago",
+  "opening_hours": "Horário",
+  "phone": "Telefone",
+  "website": "Site"
+ },
+ "reports": {
+  "ok": "✅ A funcionar",
+  "full": "🈵 Cheio agora",
+  "closed": "⛔ Fechado"
+ },
+ "landing": {
+  "headline": "Onde posso montar a tenda?",
+  "lead": "Parques de campismo e de caravanas na Roménia do OpenStreetMap, com os serviços lá registados.",
+  "cards": [
+   [
+    "🚿",
+    "Serviços",
+    "Filtros para água, duches e caravanas, quando há dados."
+   ],
+   [
+    "⛔",
+    "Fechado ou cheio?",
+    "Deixa uma nota para o próximo viajante."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso reservar na aplicação?",
+    "Não. Telefona ou visita o site do parque, se estiver indicado."
+   ],
+   [
+    "O que não aparece é proibido?",
+    "O mapa não diz onde mais podes acampar. Pergunta localmente."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "parque de campismo",
+  "caravan_site": "parque de caravanas",
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "hot": "quente"
+ },
+ "filters": {
+  "rv": "🚐 Caravanas",
+  "water": "🚰 Água potável",
+  "shower": "🚿 Duche"
+ }
+}

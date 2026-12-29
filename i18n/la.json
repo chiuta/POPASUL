@@ -1,0 +1,61 @@
+{
+ "tagline": "castra et loci curribus habitabilibus",
+ "singular": "Mansio",
+ "fields": {
+  "tourism": "Genus",
+  "tents": "Tentoria",
+  "caravans": "Currus habitabiles",
+  "drinking_water": "Aqua potabilis",
+  "toilets": "Latrinae",
+  "shower": "Balneum pluvium",
+  "power_supply": "Vis electrica",
+  "fee": "Pretium",
+  "opening_hours": "Horae",
+  "phone": "Telephonum",
+  "website": "Situs interretialis"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "full": "🈵 Nunc plena",
+  "closed": "⛔ Clausa"
+ },
+ "landing": {
+  "headline": "Ubi tentorium figam?",
+  "lead": "Castra et loci curribus habitabilibus in Romania ex OpenStreetMap, cum commoditatibus ibi relatis.",
+  "cards": [
+   [
+    "🚿",
+    "Commoditates",
+    "Cribra aquae, balnei pluvii et curruum habitabilium, ubi data exstant."
+   ],
+   [
+    "⛔",
+    "Clausum aut plenum?",
+    "Verbum proximo viatori relinque."
+   ]
+  ],
+  "faq": [
+   [
+    "Possumne in applicatione locum reservare?",
+    "Minime. Telephona aut situm castrorum interretialem visita, si indicatur."
+   ],
+   [
+    "Estne vetitum quod non ostenditur?",
+    "Tabula non dicit ubi alibi castra ponere liceat. Incolas interroga."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "castra",
+  "caravan_site": "locus curribus habitabilibus",
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "hot": "aqua calida"
+ },
+ "filters": {
+  "rv": "🚐 Currus habitabiles",
+  "water": "🚰 Aqua potabilis",
+  "shower": "🚿 Balneum"
+ }
+}

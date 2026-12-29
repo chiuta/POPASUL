@@ -1,0 +1,61 @@
+{
+ "tagline": "kampingje dhe ndalesa për karvane",
+ "singular": "Ndalesë",
+ "fields": {
+  "tourism": "Lloji",
+  "tents": "Çadra",
+  "caravans": "Karvane",
+  "drinking_water": "Ujë i pijshëm",
+  "toilets": "Tualete",
+  "shower": "Dush",
+  "power_supply": "Energji elektrike",
+  "fee": "Me pagesë",
+  "opening_hours": "Orari",
+  "phone": "Telefoni",
+  "website": "Faqja web"
+ },
+ "reports": {
+  "ok": "✅ Funksionon",
+  "full": "🈵 Plot tani",
+  "closed": "⛔ Mbyllur"
+ },
+ "landing": {
+  "headline": "Ku mund ta ngre çadrën?",
+  "lead": "Kampingje dhe ndalesa për karvane në Rumani nga OpenStreetMap, me shërbimet e shënuara atje.",
+  "cards": [
+   [
+    "🚿",
+    "Shërbime",
+    "Filtra për ujë, dushe dhe karvane, aty ku ka të dhëna."
+   ],
+   [
+    "⛔",
+    "Mbyllur apo plot?",
+    "Lër një fjalë për udhëtarin tjetër."
+   ]
+  ],
+  "faq": [
+   [
+    "A mund të rezervoj në aplikacion?",
+    "Jo. Telefono ose vizito faqen e kampingut, nëse është dhënë."
+   ],
+   [
+    "A është e ndaluar çdo gjë që nuk shfaqet?",
+    "Harta nuk tregon ku tjetër lejohet kampimi. Pyet vendasit."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kamping",
+  "caravan_site": "vend për karvane",
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "hot": "ujë i ngrohtë"
+ },
+ "filters": {
+  "rv": "🚐 Për karvane",
+  "water": "🚰 Ujë i pijshëm",
+  "shower": "🚿 Dush"
+ }
+}

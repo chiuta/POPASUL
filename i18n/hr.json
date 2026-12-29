@@ -1,0 +1,61 @@
+{
+ "tagline": "kampovi i mjesta za kampere",
+ "singular": "Odmorište",
+ "fields": {
+  "tourism": "Vrsta",
+  "tents": "Šatori",
+  "caravans": "Kamp-kućice",
+  "drinking_water": "Pitka voda",
+  "toilets": "WC",
+  "shower": "Tuš",
+  "power_supply": "Struja",
+  "fee": "Naplata",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon",
+  "website": "Web-stranica"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "full": "🈵 Sada puno",
+  "closed": "⛔ Zatvoreno"
+ },
+ "landing": {
+  "headline": "Gdje mogu razapeti šator?",
+  "lead": "Kampovi i mjesta za kamp-kućice u Rumunjskoj iz OpenStreetMap, s ondje zabilježenim sadržajima.",
+  "cards": [
+   [
+    "🚿",
+    "Sadržaji",
+    "Filtri za vodu, tuševe i kamp-kućice, gdje podaci postoje."
+   ],
+   [
+    "⛔",
+    "Zatvoreno ili puno?",
+    "Ostavi poruku sljedećem putniku."
+   ]
+  ],
+  "faq": [
+   [
+    "Mogu li rezervirati u aplikaciji?",
+    "Ne. Nazovi ili posjeti web-stranicu kampa, ako je navedena."
+   ],
+   [
+    "Je li sve što nije prikazano zabranjeno?",
+    "Karta ne govori gdje drugdje smiješ kampirati. Raspitaj se na licu mjesta."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kamp",
+  "caravan_site": "mjesto za kamp-kućice",
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "hot": "topla voda"
+ },
+ "filters": {
+  "rv": "🚐 Za kampere",
+  "water": "🚰 Pitka voda",
+  "shower": "🚿 Tuš"
+ }
+}

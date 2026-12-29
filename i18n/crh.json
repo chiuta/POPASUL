@@ -1,0 +1,61 @@
+{
+ "tagline": "kemping ve karavan yerleri",
+ "singular": "Toqtav yeri",
+ "fields": {
+  "tourism": "Çeşit",
+  "tents": "Çadırlar",
+  "caravans": "Karavanlar",
+  "drinking_water": "İçme suvı",
+  "toilets": "Ayaqyolları",
+  "shower": "Duş",
+  "power_supply": "Elektrik",
+  "fee": "Tölevli",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "website": "Sayt"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "full": "🈵 Şimdi tolu",
+  "closed": "⛔ Qapalı"
+ },
+ "landing": {
+  "headline": "Çadırımnı qayda qurayım?",
+  "lead": "Romaniyada kemping ve karavan yerleri, OpenStreetMap'ten, anda yazılğan qolaylıqlarnen.",
+  "cards": [
+   [
+    "🚿",
+    "Qolaylıqlar",
+    "Suv, duş ve karavan süzgüçleri, malümat olğan yerde."
+   ],
+   [
+    "⛔",
+    "Qapalımı, tolumı?",
+    "Soñraki yolcuğa bir söz qaldır."
+   ]
+  ],
+  "faq": [
+   [
+    "Programmada yer ayırtıp olamı?",
+    "Yoq. Telefon et yaki cedvelde olsa kemping saytına kir."
+   ],
+   [
+    "Kösterilmegen er şey yasaqmı?",
+    "Harita başqa qayda çadır qurıp olğanını aytmay. Yerli insanlardan sora."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kemping",
+  "caravan_site": "karavan yeri",
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "hot": "sıcaq suv"
+ },
+ "filters": {
+  "rv": "🚐 Karavan yerleri",
+  "water": "🚰 İçme suvı",
+  "shower": "🚿 Duş"
+ }
+}

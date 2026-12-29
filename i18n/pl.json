@@ -1,0 +1,61 @@
+{
+ "tagline": "kempingi i postoje dla kamperów",
+ "singular": "Postój",
+ "fields": {
+  "tourism": "Typ",
+  "tents": "Namioty",
+  "caravans": "Przyczepy",
+  "drinking_water": "Woda pitna",
+  "toilets": "Toalety",
+  "shower": "Prysznic",
+  "power_supply": "Prąd",
+  "fee": "Opłata",
+  "opening_hours": "Godziny",
+  "phone": "Telefon",
+  "website": "Strona WWW"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "full": "🈵 Brak miejsc",
+  "closed": "⛔ Zamknięte"
+ },
+ "landing": {
+  "headline": "Gdzie rozbić namiot?",
+  "lead": "Kempingi i postoje dla kamperów w Rumunii z OpenStreetMap, z zapisanym tam wyposażeniem.",
+  "cards": [
+   [
+    "🚿",
+    "Wyposażenie",
+    "Filtry dla wody, pryszniców i przyczep, jeśli są dane."
+   ],
+   [
+    "⛔",
+    "Zamknięte lub pełne?",
+    "Zostaw wiadomość dla następnego podróżnego."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy można rezerwować w aplikacji?",
+    "Nie. Zadzwoń lub wejdź na stronę kempingu, jeśli jest podana."
+   ],
+   [
+    "Czy to, czego nie ma na mapie, jest zabronione?",
+    "Mapa nie mówi, gdzie jeszcze wolno biwakować. Zapytaj na miejscu."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kemping",
+  "caravan_site": "postój dla kamperów",
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "hot": "ciepła woda"
+ },
+ "filters": {
+  "rv": "🚐 Dla kamperów",
+  "water": "🚰 Woda pitna",
+  "shower": "🚿 Prysznic"
+ }
+}

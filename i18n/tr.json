@@ -1,0 +1,61 @@
+{
+ "tagline": "kamp alanları ve karavan parkları",
+ "singular": "Konaklama yeri",
+ "fields": {
+  "tourism": "Tür",
+  "tents": "Çadır",
+  "caravans": "Karavan",
+  "drinking_water": "İçme suyu",
+  "toilets": "Tuvalet",
+  "shower": "Duş",
+  "power_supply": "Elektrik",
+  "fee": "Ücret",
+  "opening_hours": "Saatler",
+  "phone": "Telefon",
+  "website": "Web sitesi"
+ },
+ "reports": {
+  "ok": "✅ Hizmet veriyor",
+  "full": "🈵 Şu an dolu",
+  "closed": "⛔ Kapalı"
+ },
+ "landing": {
+  "headline": "Çadırımı nereye kurabilirim?",
+  "lead": "OpenStreetMap'ten Romanya'daki kamp alanları ve karavan parkları, orada kayıtlı olanaklarıyla.",
+  "cards": [
+   [
+    "🚿",
+    "Olanaklar",
+    "Verilerde varsa su, duş ve karavan filtreleri."
+   ],
+   [
+    "⛔",
+    "Kapalı mı, dolu mu?",
+    "Sonraki yolcuya haber bırak."
+   ]
+  ],
+  "faq": [
+   [
+    "Uygulamadan rezervasyon yapabilir miyim?",
+    "Hayır. Ara ya da belirtilmişse kamp alanının web sitesine gir."
+   ],
+   [
+    "Haritada görünmeyen yerler yasak mı?",
+    "Harita bunların dışında nerede kamp yapabileceğini söylemez. Yerel olarak sor."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kamp alanı",
+  "caravan_site": "karavan parkı",
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "hot": "sıcak su"
+ },
+ "filters": {
+  "rv": "🚐 Karavan parkları",
+  "water": "🚰 İçme suyu",
+  "shower": "🚿 Duş"
+ }
+}

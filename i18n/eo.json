@@ -1,0 +1,61 @@
+{
+ "tagline": "tendumejoj kaj haltejoj por ruldomoj",
+ "singular": "Haltloko",
+ "fields": {
+  "tourism": "Speco",
+  "tents": "Tendoj",
+  "caravans": "Ruldomoj",
+  "drinking_water": "Trinkakvo",
+  "toilets": "Necesejoj",
+  "shower": "Duŝo",
+  "power_supply": "Elektro",
+  "fee": "Pago",
+  "opening_hours": "Horaro",
+  "phone": "Telefono",
+  "website": "Retejo"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "full": "🈵 Nun plena",
+  "closed": "⛔ Fermita"
+ },
+ "landing": {
+  "headline": "Kie mi povas starigi mian tendon?",
+  "lead": "Tendumejoj kaj haltejoj por ruldomoj en Rumanio el OpenStreetMap, kun la tie registritaj ekipaĵoj.",
+  "cards": [
+   [
+    "🚿",
+    "Ekipaĵoj",
+    "Filtriloj por akvo, duŝoj kaj ruldomoj, kie datumoj ekzistas."
+   ],
+   [
+    "⛔",
+    "Fermita aŭ plena?",
+    "Lasu noton por la sekva vojaĝanto."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu mi povas rezervi en la aplikaĵo?",
+    "Ne. Telefonu aŭ vizitu la retejon de la tendumejo, se ĝi estas indikita."
+   ],
+   [
+    "Ĉu ĉio nemontrita estas malpermesita?",
+    "La mapo ne diras, kie vi rajtas tendumi aliloke. Demandu surloke."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "tendumejo",
+  "caravan_site": "ruldomejo",
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "hot": "varma"
+ },
+ "filters": {
+  "rv": "🚐 Ruldomejoj",
+  "water": "🚰 Trinkakvo",
+  "shower": "🚿 Duŝo"
+ }
+}

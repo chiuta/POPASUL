@@ -1,0 +1,61 @@
+{
+ "tagline": "campings y áreas para autocaravanas",
+ "singular": "Parada",
+ "fields": {
+  "tourism": "Tipo",
+  "tents": "Tiendas",
+  "caravans": "Caravanas",
+  "drinking_water": "Agua potable",
+  "toilets": "Aseos",
+  "shower": "Ducha",
+  "power_supply": "Toma eléctrica",
+  "fee": "De pago",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "website": "Web"
+ },
+ "reports": {
+  "ok": "✅ En funcionamiento",
+  "full": "🈵 Lleno ahora",
+  "closed": "⛔ Cerrado"
+ },
+ "landing": {
+  "headline": "¿Dónde puedo montar la tienda?",
+  "lead": "Campings y áreas para caravanas de Rumanía según OpenStreetMap, con los servicios que allí constan.",
+  "cards": [
+   [
+    "🚿",
+    "Servicios",
+    "Filtros de agua, duchas y caravanas, cuando existen los datos."
+   ],
+   [
+    "⛔",
+    "¿Cerrado o lleno?",
+    "Deja un aviso para el próximo viajero."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Puedo reservar en la app?",
+    "No. Llama o visita la web del camping, si figura."
+   ],
+   [
+    "¿Lo que no aparece está prohibido?",
+    "El mapa no dice dónde más se puede acampar. Pregunta en la zona."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "camping",
+  "caravan_site": "área de caravanas",
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "hot": "agua caliente"
+ },
+ "filters": {
+  "rv": "🚐 Caravanas",
+  "water": "🚰 Agua potable",
+  "shower": "🚿 Ducha"
+ }
+}

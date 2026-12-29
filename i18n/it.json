@@ -1,0 +1,61 @@
+{
+ "tagline": "campeggi e aree camper",
+ "singular": "Sosta",
+ "fields": {
+  "tourism": "Tipo",
+  "tents": "Tende",
+  "caravans": "Roulotte",
+  "drinking_water": "Acqua potabile",
+  "toilets": "Bagni",
+  "shower": "Doccia",
+  "power_supply": "Corrente elettrica",
+  "fee": "A pagamento",
+  "opening_hours": "Orari",
+  "phone": "Telefono",
+  "website": "Sito web"
+ },
+ "reports": {
+  "ok": "✅ In funzione",
+  "full": "🈵 Pieno ora",
+  "closed": "⛔ Chiuso"
+ },
+ "landing": {
+  "headline": "Dove posso piantare la tenda?",
+  "lead": "Campeggi e aree camper in Romania da OpenStreetMap, con i servizi lì registrati.",
+  "cards": [
+   [
+    "🚿",
+    "Servizi",
+    "Filtri per acqua, docce e camper, dove i dati esistono."
+   ],
+   [
+    "⛔",
+    "Chiuso o pieno?",
+    "Lascia un avviso per il prossimo viaggiatore."
+   ]
+  ],
+  "faq": [
+   [
+    "Posso prenotare nell’app?",
+    "No. Telefona o visita il sito del campeggio, se indicato."
+   ],
+   [
+    "Ciò che non compare è vietato?",
+    "La mappa non dice dove puoi campeggiare altrove. Chiedi sul posto."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "campeggio",
+  "caravan_site": "area camper",
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "hot": "calda"
+ },
+ "filters": {
+  "rv": "🚐 Aree camper",
+  "water": "🚰 Acqua potabile",
+  "shower": "🚿 Doccia"
+ }
+}

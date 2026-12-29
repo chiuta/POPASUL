@@ -1,0 +1,61 @@
+{
+ "tagline": "kampìngur thaj thana vaś rulòte",
+ "singular": "Ačhipen",
+ "fields": {
+  "tourism": "Tipo",
+  "tents": "Cerhe",
+  "caravans": "Rulòte",
+  "drinking_water": "Piimasqo pani",
+  "toilets": "Toaletur",
+  "shower": "Duśo",
+  "power_supply": "Kùrento",
+  "fee": "Pokinimos",
+  "opening_hours": "Programo",
+  "phone": "Telefono",
+  "website": "Web-rig"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "full": "🈵 Pherdo akana",
+  "closed": "⛔ Phandlo"
+ },
+ "landing": {
+  "headline": "Kaj śaj thav mi cerha?",
+  "lead": "Kampìngur thaj thana vaś rulòte ande Rumùnia andar OpenStreetMap, e butănça save si othe ramome.",
+  "cards": [
+   [
+    "🚿",
+    "Bută po than",
+    "Filtrur vaś pani, duśo thaj rulòte, kaj si datură."
+   ],
+   [
+    "⛔",
+    "Phandlo vaj pherdo?",
+    "Muk jekh vorba e avere dromaresqe."
+   ]
+  ],
+  "faq": [
+   [
+    "Śaj rezervisarav ande aplikàcia?",
+    "Na. Akhar vaj dikh e kampìngosqi web-rig, te si."
+   ],
+   [
+    "So na dićhol si oprime?",
+    "I harta na phenel kaj aver śaj thos cerha. Puć e manuśen othe."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kampìng",
+  "caravan_site": "than vaś rulòte",
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "hot": "tato pani"
+ },
+ "filters": {
+  "rv": "🚐 Vaś rulòte",
+  "water": "🚰 Piimasqo pani",
+  "shower": "🚿 Duśo"
+ }
+}

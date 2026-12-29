@@ -1,0 +1,61 @@
+{
+ "tagline": "kempy a stání pro karavany",
+ "singular": "Zastávka",
+ "fields": {
+  "tourism": "Typ",
+  "tents": "Stany",
+  "caravans": "Karavany",
+  "drinking_water": "Pitná voda",
+  "toilets": "Toalety",
+  "shower": "Sprcha",
+  "power_supply": "Elektrická přípojka",
+  "fee": "Poplatek",
+  "opening_hours": "Otevírací doba",
+  "phone": "Telefon",
+  "website": "Web"
+ },
+ "reports": {
+  "ok": "✅ V provozu",
+  "full": "🈵 Teď plno",
+  "closed": "⛔ Zavřeno"
+ },
+ "landing": {
+  "headline": "Kde si postavím stan?",
+  "lead": "Kempy a stání pro karavany v Rumunsku z OpenStreetMap, s vybavením, které je tam zaznamenáno.",
+  "cards": [
+   [
+    "🚿",
+    "Vybavení",
+    "Filtry pro vodu, sprchy a karavany, pokud data existují."
+   ],
+   [
+    "⛔",
+    "Zavřeno nebo plno?",
+    "Nechte vzkaz dalšímu cestovateli."
+   ]
+  ],
+  "faq": [
+   [
+    "Můžu rezervovat v aplikaci?",
+    "Ne. Zavolejte nebo navštivte web kempu, pokud je uveden."
+   ],
+   [
+    "Je všechno, co tu není, zakázané?",
+    "Mapa neříká, kde jinde smíte kempovat. Zeptejte se na místě."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kemp",
+  "caravan_site": "stání pro karavany",
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "hot": "teplá"
+ },
+ "filters": {
+  "rv": "🚐 Pro karavany",
+  "water": "🚰 Pitná voda",
+  "shower": "🚿 Sprcha"
+ }
+}
