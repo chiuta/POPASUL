@@ -1,0 +1,335 @@
+{
+  "id": "popasul",
+  "name": "POPASUL",
+  "tagline": "camping și locuri pentru rulote",
+  "singular": "Popas",
+  "icon": "⛺",
+  "color": "#1b4d2e",
+  "data": "https://chiuta.ro/vatra-date/popasul/",
+  "tag": "vatra-popasul",
+  "version": "0.6.0",
+  "fields": {
+    "tourism": "Tip",
+    "tents": "Corturi",
+    "caravans": "Rulote",
+    "drinking_water": "Apă potabilă",
+    "toilets": "Toalete",
+    "shower": "Duș",
+    "power_supply": "Curent electric",
+    "fee": "Cu taxă",
+    "opening_hours": "Program",
+    "phone": "Telefon",
+    "website": "Site"
+  },
+  "values": {
+    "camp_site": "camping",
+    "caravan_site": "loc pentru rulote",
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "hot": "apă caldă"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "full": "🈵 Plin acum",
+    "closed": "⛔ Închis"
+  },
+  "bad": [
+    "full",
+    "closed"
+  ],
+  "filters": [
+    {
+      "id": "rv",
+      "tag": "tourism",
+      "value": "caravan_site",
+      "label": "🚐 Pentru rulote"
+    },
+    {
+      "id": "water",
+      "tag": "drinking_water",
+      "value": "yes",
+      "label": "🚰 Apă potabilă"
+    },
+    {
+      "id": "shower",
+      "tag": "shower",
+      "has": true,
+      "label": "🚿 Duș"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "campsites and caravan stops",
+      "singular": "Stop",
+      "fields": {
+        "tourism": "Type",
+        "tents": "Tents",
+        "caravans": "Caravans",
+        "drinking_water": "Drinking water",
+        "toilets": "Toilets",
+        "shower": "Shower",
+        "power_supply": "Power supply",
+        "fee": "Fee",
+        "opening_hours": "Hours",
+        "phone": "Phone",
+        "website": "Website"
+      },
+      "values": {
+        "camp_site": "camp site",
+        "caravan_site": "caravan site",
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "hot": "hot"
+      },
+      "reports": {
+        "ok": "✅ Operating",
+        "full": "🈵 Full now",
+        "closed": "⛔ Closed"
+      },
+      "filters": {
+        "rv": "🚐 Caravan sites",
+        "water": "🚰 Drinking water",
+        "shower": "🚿 Shower"
+      }
+    },
+    "hu": {
+      "tagline": "kempingek és lakóautós megállók",
+      "singular": "Megálló",
+      "fields": {
+        "tourism": "Típus",
+        "tents": "Sátrak",
+        "caravans": "Lakókocsik",
+        "drinking_water": "Ivóvíz",
+        "toilets": "Mosdó",
+        "shower": "Zuhany",
+        "power_supply": "Áramcsatlakozás",
+        "fee": "Belépő/díj",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon",
+        "website": "Weboldal"
+      },
+      "values": {
+        "camp_site": "kemping",
+        "caravan_site": "lakóautó-parkoló",
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "hot": "meleg vizes"
+      },
+      "reports": {
+        "ok": "✅ Üzemel",
+        "full": "🈵 Most tele van",
+        "closed": "⛔ Zárva"
+      },
+      "filters": {
+        "rv": "🚐 Lakóautóknak",
+        "water": "🚰 Ivóvíz",
+        "shower": "🚿 Zuhany"
+      }
+    },
+    "de": {
+      "tagline": "Camping- und Stellplätze",
+      "singular": "Platz",
+      "fields": {
+        "tourism": "Typ",
+        "tents": "Zelte",
+        "caravans": "Wohnwagen",
+        "drinking_water": "Trinkwasser",
+        "toilets": "Toiletten",
+        "shower": "Dusche",
+        "power_supply": "Stromanschluss",
+        "fee": "Gebührenpflichtig",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon",
+        "website": "Website"
+      },
+      "values": {
+        "camp_site": "Campingplatz",
+        "caravan_site": "Stellplatz",
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "hot": "warm"
+      },
+      "reports": {
+        "ok": "✅ In Betrieb",
+        "full": "🈵 Gerade voll",
+        "closed": "⛔ Geschlossen"
+      },
+      "filters": {
+        "rv": "🚐 Stellplätze",
+        "water": "🚰 Trinkwasser",
+        "shower": "🚿 Dusche"
+      }
+    },
+    "fr": {
+      "tagline": "campings et aires pour camping-cars",
+      "singular": "Halte",
+      "fields": {
+        "tourism": "Type",
+        "tents": "Tentes",
+        "caravans": "Caravanes",
+        "drinking_water": "Eau potable",
+        "toilets": "Toilettes",
+        "shower": "Douche",
+        "power_supply": "Électricité",
+        "fee": "Payant",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone",
+        "website": "Site web"
+      },
+      "values": {
+        "camp_site": "camping",
+        "caravan_site": "aire de camping-car",
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "hot": "chaude"
+      },
+      "reports": {
+        "ok": "✅ En service",
+        "full": "🈵 Complet",
+        "closed": "⛔ Fermé"
+      },
+      "filters": {
+        "rv": "🚐 Aires camping-car",
+        "water": "🚰 Eau potable",
+        "shower": "🚿 Douche"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde pun cortul?",
+      "lead": "Campinguri și locuri pentru rulote din România marcate în OpenStreetMap, cu dotările trecute acolo.",
+      "cards": [
+        [
+          "🚿",
+          "Dotări",
+          "Filtre pentru apă potabilă, duș și rulote, unde datele există."
+        ],
+        [
+          "⛔",
+          "Închis sau plin?",
+          "Lasă o vorbă pentru următorul drumeț."
+        ]
+      ],
+      "faq": [
+        [
+          "Pot rezerva din aplicație?",
+          "Nu. Sună sau intră pe site-ul campingului, dacă e trecut."
+        ],
+        [
+          "Ce nu apare, e interzis?",
+          "Harta nu spune unde ai voie să campezi în afara acestor locuri. Întreabă local."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can I pitch my tent?",
+      "lead": "Campsites and caravan stops in Romania from OpenStreetMap, with the facilities recorded there.",
+      "cards": [
+        [
+          "🚿",
+          "Facilities",
+          "Filters for water, showers and caravans, where data exists."
+        ],
+        [
+          "⛔",
+          "Closed or full?",
+          "Leave a word for the next traveller."
+        ]
+      ],
+      "faq": [
+        [
+          "Can I book in the app?",
+          "No. Phone or visit the campsite’s website, if listed."
+        ],
+        [
+          "Is anything not shown forbidden?",
+          "The map does not say where you may camp elsewhere. Ask locally."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol verhetek sátrat?",
+      "lead": "Romániai kempingek és lakóautós megállók az OpenStreetMapből, az ott rögzített felszereltséggel.",
+      "cards": [
+        [
+          "🚿",
+          "Felszereltség",
+          "Szűrők ivóvízre, zuhanyra és lakóautóra, ahol van adat."
+        ],
+        [
+          "⛔",
+          "Zárva vagy tele?",
+          "Hagyj üzenetet a következő utazónak."
+        ]
+      ],
+      "faq": [
+        [
+          "Foglalhatok az alkalmazásban?",
+          "Nem. Telefonálj vagy nézd meg a kemping oldalát, ha szerepel."
+        ],
+        [
+          "Ami nem szerepel, tilos?",
+          "A térkép nem mondja meg, hol szabad még táborozni. Érdeklődj helyben."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo kann ich zelten?",
+      "lead": "Camping- und Stellplätze in Rumänien aus OpenStreetMap mit den dort erfassten Angaben zur Ausstattung.",
+      "cards": [
+        [
+          "🚿",
+          "Ausstattung",
+          "Filter für Wasser, Dusche und Wohnmobile, soweit erfasst."
+        ],
+        [
+          "⛔",
+          "Zu oder voll?",
+          "Gib dem Nächsten Bescheid."
+        ]
+      ],
+      "faq": [
+        [
+          "Kann ich in der App buchen?",
+          "Nein. Anrufen oder die Website besuchen, falls angegeben."
+        ],
+        [
+          "Ist alles Fehlende verboten?",
+          "Die Karte sagt nicht, wo man sonst zelten darf. Frag vor Ort."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où planter ma tente ?",
+      "lead": "Campings et aires de Roumanie d’après OpenStreetMap, avec les équipements saisis.",
+      "cards": [
+        [
+          "🚿",
+          "Équipements",
+          "Filtres eau, douche et camping-car, quand l’info existe."
+        ],
+        [
+          "⛔",
+          "Fermé ou complet ?",
+          "Prévenez le prochain voyageur."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je réserver ?",
+          "Non. Téléphonez ou consultez le site du camping, s’il est indiqué."
+        ],
+        [
+          "Ce qui manque est-il interdit ?",
+          "La carte ne dit pas où camper ailleurs. Renseignez-vous sur place."
+        ]
+      ]
+    }
+  }
+}
