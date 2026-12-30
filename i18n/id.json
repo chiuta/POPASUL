@@ -1,0 +1,61 @@
+{
+ "tagline": "bumi perkemahan dan persinggahan karavan",
+ "singular": "Persinggahan",
+ "fields": {
+  "tourism": "Jenis",
+  "tents": "Tenda",
+  "caravans": "Karavan",
+  "drinking_water": "Air minum",
+  "toilets": "Toilet",
+  "shower": "Kamar mandi",
+  "power_supply": "Listrik",
+  "fee": "Tiket masuk",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon",
+  "website": "Situs web"
+ },
+ "reports": {
+  "ok": "✅ Beroperasi",
+  "full": "🈵 Penuh sekarang",
+  "closed": "⛔ Tutup"
+ },
+ "landing": {
+  "headline": "Di mana saya bisa mendirikan tenda?",
+  "lead": "Bumi perkemahan dan persinggahan karavan di Rumania dari OpenStreetMap, dengan fasilitas yang tercatat di sana.",
+  "cards": [
+   [
+    "🚿",
+    "Fasilitas",
+    "Filter air, kamar mandi, dan karavan, bila datanya ada."
+   ],
+   [
+    "⛔",
+    "Tutup atau penuh?",
+    "Tinggalkan pesan untuk pelancong berikutnya."
+   ]
+  ],
+  "faq": [
+   [
+    "Bisakah memesan lewat aplikasi?",
+    "Tidak. Telepon atau kunjungi situs perkemahan, bila tercantum."
+   ],
+   [
+    "Apakah yang tidak ditampilkan berarti dilarang?",
+    "Peta tidak menyebutkan di mana lagi Anda boleh berkemah. Tanyakan warga setempat."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "bumi perkemahan",
+  "caravan_site": "area karavan",
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "hot": "air panas"
+ },
+ "filters": {
+  "rv": "🚐 Area karavan",
+  "water": "🚰 Air minum",
+  "shower": "🚿 Kamar mandi"
+ }
+}
