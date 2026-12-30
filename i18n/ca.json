@@ -1,0 +1,61 @@
+{
+ "tagline": "càmpings i àrees d'autocaravanes",
+ "singular": "Parada",
+ "fields": {
+  "tourism": "Tipus",
+  "tents": "Tendes",
+  "caravans": "Autocaravanes",
+  "drinking_water": "Aigua potable",
+  "toilets": "Lavabos",
+  "shower": "Dutxes",
+  "power_supply": "Electricitat",
+  "fee": "Entrada",
+  "opening_hours": "Horari",
+  "phone": "Telèfon",
+  "website": "Lloc web"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "full": "🈵 Ple ara",
+  "closed": "⛔ Tancat"
+ },
+ "landing": {
+  "headline": "On planto la tenda?",
+  "lead": "Càmpings i àrees d'autocaravanes de Romania des d'OpenStreetMap, amb els serveis que hi consten.",
+  "cards": [
+   [
+    "🚿",
+    "Serveis",
+    "Filtres d'aigua, dutxes i autocaravanes, quan hi ha dades."
+   ],
+   [
+    "⛔",
+    "Tancat o ple?",
+    "Deixeu un missatge per al següent viatger."
+   ]
+  ],
+  "faq": [
+   [
+    "Es pot reservar a l'aplicació?",
+    "No. Truqueu o visiteu el web del càmping, si hi consta."
+   ],
+   [
+    "El que no surt està prohibit?",
+    "El mapa no diu on més podeu acampar. Pregunteu a la gent del lloc."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "càmping",
+  "caravan_site": "àrea d'autocaravanes",
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "hot": "aigua calenta"
+ },
+ "filters": {
+  "rv": "🚐 Autocaravanes",
+  "water": "🚰 Aigua potable",
+  "shower": "🚿 Dutxes"
+ }
+}
