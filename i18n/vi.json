@@ -1,0 +1,61 @@
+{
+ "tagline": "khu cắm trại và bãi đỗ xe lưu động",
+ "singular": "Điểm dừng",
+ "fields": {
+  "tourism": "Loại",
+  "tents": "Lều",
+  "caravans": "Xe lưu động",
+  "drinking_water": "Nước uống",
+  "toilets": "Nhà vệ sinh",
+  "shower": "Phòng tắm",
+  "power_supply": "Điện",
+  "fee": "Phí vào cửa",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại",
+  "website": "Trang web"
+ },
+ "reports": {
+  "ok": "✅ Đang hoạt động",
+  "full": "🈵 Đang kín chỗ",
+  "closed": "⛔ Đã đóng"
+ },
+ "landing": {
+  "headline": "Dựng lều ở đâu?",
+  "lead": "Khu cắm trại và bãi đỗ xe lưu động ở Romania từ OpenStreetMap, với tiện ích ghi ở đó.",
+  "cards": [
+   [
+    "🚿",
+    "Tiện ích",
+    "Bộ lọc nước, phòng tắm và xe lưu động, nơi có dữ liệu."
+   ],
+   [
+    "⛔",
+    "Đóng hay kín chỗ?",
+    "Để lại lời nhắn cho người đi sau."
+   ]
+  ],
+  "faq": [
+   [
+    "Đặt chỗ trong ứng dụng được không?",
+    "Không. Hãy gọi hoặc vào trang web của khu cắm trại, nếu có."
+   ],
+   [
+    "Chỗ không hiện có bị cấm không?",
+    "Bản đồ không cho biết bạn được cắm trại ở đâu khác. Hãy hỏi người địa phương."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "khu cắm trại",
+  "caravan_site": "bãi xe lưu động",
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "hot": "nước nóng"
+ },
+ "filters": {
+  "rv": "🚐 Bãi xe lưu động",
+  "water": "🚰 Nước uống",
+  "shower": "🚿 Phòng tắm"
+ }
+}
