@@ -1,0 +1,61 @@
+{
+ "tagline": "maeneo ya kambi na vituo vya karavani",
+ "singular": "Kituo",
+ "fields": {
+  "tourism": "Aina",
+  "tents": "Mahema",
+  "caravans": "Karavani",
+  "drinking_water": "Maji ya kunywa",
+  "toilets": "Vyoo",
+  "shower": "Bafu",
+  "power_supply": "Umeme",
+  "fee": "Kiingilio",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu",
+  "website": "Tovuti"
+ },
+ "reports": {
+  "ok": "✅ Kinafanya kazi",
+  "full": "🈵 Kimejaa sasa",
+  "closed": "⛔ Imefungwa"
+ },
+ "landing": {
+  "headline": "Nipige hema wapi?",
+  "lead": "Maeneo ya kambi na vituo vya karavani nchini Romania kutoka OpenStreetMap, na huduma zilizoandikwa huko.",
+  "cards": [
+   [
+    "🚿",
+    "Huduma",
+    "Vichujio vya maji, bafu na karavani, pale data ipo."
+   ],
+   [
+    "⛔",
+    "Imefungwa au imejaa?",
+    "Mwachie msafiri anayefuata ujumbe."
+   ]
+  ],
+  "faq": [
+   [
+    "Naweza kuweka nafasi kwenye programu?",
+    "Hapana. Piga simu au tembelea tovuti ya kambi, kama imeorodheshwa."
+   ],
+   [
+    "Je, kisichoonyeshwa kimepigwa marufuku?",
+    "Ramani haisemi mahali pengine unaporuhusiwa kupiga kambi. Uliza wenyeji."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "eneo la kambi",
+  "caravan_site": "eneo la karavani",
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "hot": "maji moto"
+ },
+ "filters": {
+  "rv": "🚐 Maeneo ya karavani",
+  "water": "🚰 Maji ya kunywa",
+  "shower": "🚿 Bafu"
+ }
+}
