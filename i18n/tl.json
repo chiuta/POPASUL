@@ -1,0 +1,61 @@
+{
+ "tagline": "mga campsite at hintuan ng caravan",
+ "singular": "Hintuan",
+ "fields": {
+  "tourism": "Uri",
+  "tents": "Mga tolda",
+  "caravans": "Mga caravan",
+  "drinking_water": "Inuming tubig",
+  "toilets": "Mga palikuran",
+  "shower": "Paliguan",
+  "power_supply": "Suplay ng kuryente",
+  "fee": "Bayad",
+  "opening_hours": "Oras",
+  "phone": "Telepono",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "full": "🈵 Puno ngayon",
+  "closed": "⛔ Sarado"
+ },
+ "landing": {
+  "headline": "Saan ako puwedeng magtayo ng tolda?",
+  "lead": "Mga campsite at hintuan ng caravan sa Romania mula sa OpenStreetMap, kasama ang mga pasilidad na nakatala roon.",
+  "cards": [
+   [
+    "🚿",
+    "Mga pasilidad",
+    "Mga filter para sa tubig, paliguan at caravan, kung may datos."
+   ],
+   [
+    "⛔",
+    "Sarado o puno?",
+    "Mag-iwan ng mensahe para sa susunod na manlalakbay."
+   ]
+  ],
+  "faq": [
+   [
+    "Makakapag-book ba ako sa app?",
+    "Hindi. Tumawag o bisitahin ang website ng campsite, kung nakalista."
+   ],
+   [
+    "Bawal ba ang anumang hindi ipinapakita?",
+    "Hindi sinasabi ng mapa kung saan ka pa puwedeng magkampo. Magtanong sa mga tagaroon."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "campsite",
+  "caravan_site": "lugar ng caravan",
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "hot": "mainit"
+ },
+ "filters": {
+  "rv": "🚐 Mga lugar ng caravan",
+  "water": "🚰 Inuming tubig",
+  "shower": "🚿 Paliguan"
+ }
+}

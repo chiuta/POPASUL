@@ -1,0 +1,61 @@
+{
+ "tagline": "campingplasser og bobilplasser",
+ "singular": "Stoppested",
+ "fields": {
+  "tourism": "Type",
+  "tents": "Telt",
+  "caravans": "Campingvogner",
+  "drinking_water": "Drikkevann",
+  "toilets": "Toaletter",
+  "shower": "Dusj",
+  "power_supply": "Strøm",
+  "fee": "Avgift",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon",
+  "website": "Nettsted"
+ },
+ "reports": {
+  "ok": "✅ I drift",
+  "full": "🈵 Fullt nå",
+  "closed": "⛔ Stengt"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg slå opp teltet?",
+  "lead": "Campingplasser og bobilplasser i Romania fra OpenStreetMap, med fasilitetene registrert der.",
+  "cards": [
+   [
+    "🚿",
+    "Fasiliteter",
+    "Filtre for vann, dusj og campingvogner, der det finnes data."
+   ],
+   [
+    "⛔",
+    "Stengt eller fullt?",
+    "Legg igjen en beskjed til neste reisende."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jeg bestille i appen?",
+    "Nei. Ring eller besøk campingplassens nettsted, hvis det er oppgitt."
+   ],
+   [
+    "Er alt som ikke vises, forbudt?",
+    "Kartet sier ikke hvor du ellers kan campe. Spør lokalt."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "campingplass",
+  "caravan_site": "bobilplass",
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "hot": "varmt"
+ },
+ "filters": {
+  "rv": "🚐 Bobilplasser",
+  "water": "🚰 Drikkevann",
+  "shower": "🚿 Dusj"
+ }
+}
