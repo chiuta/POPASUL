@@ -1,0 +1,61 @@
+{
+ "tagline": "tapak perkhemahan dan hentian karavan",
+ "singular": "Hentian",
+ "fields": {
+  "tourism": "Jenis",
+  "tents": "Khemah",
+  "caravans": "Karavan",
+  "drinking_water": "Air minuman",
+  "toilets": "Tandas",
+  "shower": "Bilik mandi",
+  "power_supply": "Elektrik",
+  "fee": "Bayaran masuk",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon",
+  "website": "Laman web"
+ },
+ "reports": {
+  "ok": "✅ Beroperasi",
+  "full": "🈵 Penuh sekarang",
+  "closed": "⛔ Tutup"
+ },
+ "landing": {
+  "headline": "Di mana saya boleh pasang khemah?",
+  "lead": "Tapak perkhemahan dan hentian karavan di Romania daripada OpenStreetMap, dengan kemudahan yang dicatat di sana.",
+  "cards": [
+   [
+    "🚿",
+    "Kemudahan",
+    "Penapis air, bilik mandi dan karavan, jika data wujud."
+   ],
+   [
+    "⛔",
+    "Tutup atau penuh?",
+    "Tinggalkan mesej untuk pengembara seterusnya."
+   ]
+  ],
+  "faq": [
+   [
+    "Bolehkah saya menempah dalam aplikasi?",
+    "Tidak. Telefon atau layari laman tapak perkhemahan, jika disenaraikan."
+   ],
+   [
+    "Adakah yang tidak dipaparkan dilarang?",
+    "Peta tidak menyatakan di mana lagi anda boleh berkhemah. Tanya penduduk setempat."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "tapak perkhemahan",
+  "caravan_site": "tapak karavan",
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "hot": "air panas"
+ },
+ "filters": {
+  "rv": "🚐 Tapak karavan",
+  "water": "🚰 Air minuman",
+  "shower": "🚿 Bilik mandi"
+ }
+}
