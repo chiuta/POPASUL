@@ -1,0 +1,61 @@
+{
+ "tagline": "tjaldsvæði og húsbílastæði",
+ "singular": "Áningarstaður",
+ "fields": {
+  "tourism": "Tegund",
+  "tents": "Tjöld",
+  "caravans": "Hjólhýsi",
+  "drinking_water": "Drykkjarvatn",
+  "toilets": "Salerni",
+  "shower": "Sturta",
+  "power_supply": "Rafmagn",
+  "fee": "Aðgangseyrir",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími",
+  "website": "Vefsíða"
+ },
+ "reports": {
+  "ok": "✅ Í rekstri",
+  "full": "🈵 Fullt núna",
+  "closed": "⛔ Lokað"
+ },
+ "landing": {
+  "headline": "Hvar get ég tjaldað?",
+  "lead": "Tjaldsvæði og húsbílastæði í Rúmeníu úr OpenStreetMap, með aðstöðunni sem þar er skráð.",
+  "cards": [
+   [
+    "🚿",
+    "Aðstaða",
+    "Síur fyrir vatn, sturtur og hjólhýsi, þar sem gögn eru til."
+   ],
+   [
+    "⛔",
+    "Lokað eða fullt?",
+    "Skildu eftir skilaboð til næsta ferðalangs."
+   ]
+  ],
+  "faq": [
+   [
+    "Get ég bókað í appinu?",
+    "Nei. Hringdu eða farðu á vefsíðu tjaldsvæðisins, ef hún er skráð."
+   ],
+   [
+    "Er bannað að tjalda þar sem ekkert er sýnt?",
+    "Kortið segir ekki til um hvar má tjalda annars staðar. Spyrðu heimamenn."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "tjaldsvæði",
+  "caravan_site": "hjólhýsasvæði",
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "hot": "heitt"
+ },
+ "filters": {
+  "rv": "🚐 Hjólhýsasvæði",
+  "water": "🚰 Drykkjarvatn",
+  "shower": "🚿 Sturta"
+ }
+}

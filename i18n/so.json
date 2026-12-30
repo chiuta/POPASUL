@@ -1,0 +1,61 @@
+{
+ "tagline": "goobaha kaamamka iyo joogsiyada baabuurta guriga ah",
+ "singular": "Joogsi",
+ "fields": {
+  "tourism": "Nooca",
+  "tents": "Teendhooyin",
+  "caravans": "Baabuur guri (caravan)",
+  "drinking_water": "Biyo la cabbo",
+  "toilets": "Musqulo",
+  "shower": "Meel lagu qubeysto",
+  "power_supply": "Koronto",
+  "fee": "Khidmad",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon",
+  "website": "Mareeg"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "full": "🈵 Hadda wuu buuxaa",
+  "closed": "⛔ Wuu xiran yahay"
+ },
+ "landing": {
+  "headline": "Xaggee teendhadayda ka dhisan karaa?",
+  "lead": "Goobaha kaamamka iyo joogsiyada caravan-ka ee Romania oo laga soo qaatay OpenStreetMap, leh adeegyada halkaas ku diiwaangashan.",
+  "cards": [
+   [
+    "🚿",
+    "Adeegyada",
+    "Shaandhooyin biyaha, qubeyska iyo caravan-ka, meesha xogtu jirto."
+   ],
+   [
+    "⛔",
+    "Ma xiran yahay mise wuu buuxaa?",
+    "Eray uga tag musaafirka xiga."
+   ]
+  ],
+  "faq": [
+   [
+    "App-ka ma ka qabsan karaa?",
+    "Maya. Soo wac ama booqo mareegta goobta kaamka, haddii ay ku qoran tahay."
+   ],
+   [
+    "Wax aan la muujin ma mamnuuc baa?",
+    "Khariidaddu ma sheegto meesha kale ee aad kaam ka dhisan karto. Dadka deegaanka weydii."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "goob kaam",
+  "caravan_site": "goob caravan",
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "hot": "kulul"
+ },
+ "filters": {
+  "rv": "🚐 Goobaha caravan-ka",
+  "water": "🚰 Biyo la cabbo",
+  "shower": "🚿 Qubeys"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "kempinglar va karavan toʻxtash joylari",
+ "singular": "Toʻxtash joyi",
+ "fields": {
+  "tourism": "Turi",
+  "tents": "Chodirlar",
+  "caravans": "Karavanlar",
+  "drinking_water": "Ichimlik suvi",
+  "toilets": "Hojatxonalar",
+  "shower": "Dush",
+  "power_supply": "Elektr taʼminoti",
+  "fee": "Toʻlov",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon",
+  "website": "Veb-sayt"
+ },
+ "reports": {
+  "ok": "✅ Ishlayapti",
+  "full": "🈵 Hozir toʻla",
+  "closed": "⛔ Yopiq"
+ },
+ "landing": {
+  "headline": "Chodirimni qayerda tiksam boʻladi?",
+  "lead": "OpenStreetMapʼdan olingan Ruminiyadagi kempinglar va karavan toʻxtash joylari, u yerda qayd etilgan qulayliklari bilan.",
+  "cards": [
+   [
+    "🚿",
+    "Qulayliklar",
+    "Maʼlumot mavjud joylarda suv, dush va karavan filtrlari."
+   ],
+   [
+    "⛔",
+    "Yopiqmi yoki toʻlami?",
+    "Keyingi sayohatchi uchun xabar qoldiring."
+   ]
+  ],
+  "faq": [
+   [
+    "Ilovada joy band qilsa boʻladimi?",
+    "Yoʻq. Qoʻngʻiroq qiling yoki koʻrsatilgan boʻlsa, kemping veb-saytiga kiring."
+   ],
+   [
+    "Koʻrsatilmagan joylarda taqiqlanganmi?",
+    "Xarita boshqa qayerda chodir tikish mumkinligini aytmaydi. Mahalliy aholidan soʻrang."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kemping",
+  "caravan_site": "karavan toʻxtash joyi",
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "hot": "issiq"
+ },
+ "filters": {
+  "rv": "🚐 Karavan joylari",
+  "water": "🚰 Ichimlik suvi",
+  "shower": "🚿 Dush"
+ }
+}

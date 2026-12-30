@@ -1,0 +1,61 @@
+{
+ "tagline": "kampovi i odmorišta za karavane",
+ "singular": "Stajalište",
+ "fields": {
+  "tourism": "Vrsta",
+  "tents": "Šatori",
+  "caravans": "Karavani",
+  "drinking_water": "Pitka voda",
+  "toilets": "Toaleti",
+  "shower": "Tuš",
+  "power_supply": "Napajanje strujom",
+  "fee": "Ulaznica",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon",
+  "website": "Web stranica"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "full": "🈵 Trenutno popunjeno",
+  "closed": "⛔ Zatvoreno"
+ },
+ "landing": {
+  "headline": "Gdje mogu postaviti šator?",
+  "lead": "Kampovi i odmorišta za karavane u Rumuniji iz OpenStreetMap, sa sadržajima koji su tamo zabilježeni.",
+  "cards": [
+   [
+    "🚿",
+    "Sadržaji",
+    "Filteri za vodu, tuševe i karavane, gdje podaci postoje."
+   ],
+   [
+    "⛔",
+    "Zatvoreno ili popunjeno?",
+    "Ostavite poruku sljedećem putniku."
+   ]
+  ],
+  "faq": [
+   [
+    "Mogu li rezervisati u aplikaciji?",
+    "Ne. Nazovite ili posjetite web stranicu kampa, ako je navedena."
+   ],
+   [
+    "Da li je sve što nije prikazano zabranjeno?",
+    "Karta ne kaže gdje drugdje smijete kampovati. Raspitajte se na licu mjesta."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kamp",
+  "caravan_site": "kamp za karavane",
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "hot": "topla"
+ },
+ "filters": {
+  "rv": "🚐 Mjesta za karavane",
+  "water": "🚰 Pitka voda",
+  "shower": "🚿 Tuš"
+ }
+}

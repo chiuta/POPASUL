@@ -1,0 +1,61 @@
+{
+ "tagline": "izindawo zokukhempa nezokuma kwama-caravan",
+ "singular": "Indawo yokuma",
+ "fields": {
+  "tourism": "Uhlobo",
+  "tents": "Amathende",
+  "caravans": "Ama-caravan",
+  "drinking_water": "Amanzi okuphuza",
+  "toilets": "Izindlu zangasese",
+  "shower": "Ishawa",
+  "power_supply": "Ugesi",
+  "fee": "Imali yokungena",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo",
+  "website": "Iwebhusayithi"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "full": "🈵 Igcwele manje",
+  "closed": "⛔ Kuvaliwe"
+ },
+ "landing": {
+  "headline": "Ngingalimisaphi ithende lami?",
+  "lead": "Izindawo zokukhempa nezokuma kwama-caravan eRomania ezivela ku-OpenStreetMap, nezinsiza ezibhalwe khona.",
+  "cards": [
+   [
+    "🚿",
+    "Izinsiza",
+    "Izihlungi zamanzi, amashawa nama-caravan, lapho idatha ikhona."
+   ],
+   [
+    "⛔",
+    "Kuvaliwe noma kugcwele?",
+    "Shiyela umhambi olandelayo izwi."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ngingabhukha ku-app?",
+    "Cha. Shaya ucingo noma uvakashele iwebhusayithi yendawo yokukhempa, uma ibhaliwe."
+   ],
+   [
+    "Ingabe noma yini engaboniswa ayivunyelwe?",
+    "Imephu ayisho ukuthi ungakhempa kuphi kwenye indawo. Buza abantu bendawo."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "indawo yokukhempa",
+  "caravan_site": "indawo yama-caravan",
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "hot": "ashisayo"
+ },
+ "filters": {
+  "rv": "🚐 Izindawo zama-caravan",
+  "water": "🚰 Amanzi okuphuza",
+  "shower": "🚿 Ishawa"
+ }
+}

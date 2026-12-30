@@ -1,0 +1,61 @@
+{
+ "tagline": "àwọn ibùdó àgọ́ àti ibi ìdúró ọkọ̀ àgbélé",
+ "singular": "Ibi ìdúró",
+ "fields": {
+  "tourism": "Irú",
+  "tents": "Àwọn àgọ́",
+  "caravans": "Àwọn ọkọ̀ àgbélé",
+  "drinking_water": "Omi mímu",
+  "toilets": "Àwọn ilé ìgbọ̀nsẹ̀",
+  "shower": "Ibi ìwẹ̀",
+  "power_supply": "Iná mànàmáná",
+  "fee": "Owó ìwọlé",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù",
+  "website": "Ojúlé wẹ́ẹ̀bù"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "full": "🈵 Ó ti kún báyìí",
+  "closed": "⛔ Ó ti pa"
+ },
+ "landing": {
+  "headline": "Níbo ni mo ti lè pa àgọ́ mi?",
+  "lead": "Àwọn ibùdó àgọ́ àti ibi ìdúró ọkọ̀ àgbélé ní Romania láti OpenStreetMap, pẹ̀lú àwọn ohun èlò tí a kọ sílẹ̀ níbẹ̀.",
+  "cards": [
+   [
+    "🚿",
+    "Àwọn ohun èlò",
+    "Àwọn asẹ́ fún omi, ibi ìwẹ̀ àti ọkọ̀ àgbélé, níbi tí dátà bá wà."
+   ],
+   [
+    "⛔",
+    "Ó ti pa tàbí ó ti kún?",
+    "Fi ọ̀rọ̀ sílẹ̀ fún arìnrìn-àjò tó ń bọ̀."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé mo lè gba àyè sílẹ̀ nínú áàpù?",
+    "Rárá. Pe ibùdó àgọ́ náà tàbí ṣèbẹ̀wò sí ojúlé wẹ́ẹ̀bù rẹ̀, tí a bá kọ ọ́."
+   ],
+   [
+    "Ṣé ohun tí kò bá hàn jẹ́ èèwọ̀?",
+    "Máàpù náà kò sọ ibi mìíràn tí o ti lè pàgọ́. Béèrè lọ́wọ́ àwọn ará àdúgbò."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "ibùdó àgọ́",
+  "caravan_site": "ibùdó ọkọ̀ àgbélé",
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "hot": "omi gbígbóná"
+ },
+ "filters": {
+  "rv": "🚐 Àwọn ibùdó ọkọ̀ àgbélé",
+  "water": "🚰 Omi mímu",
+  "shower": "🚿 Ibi ìwẹ̀"
+ }
+}

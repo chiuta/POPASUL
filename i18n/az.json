@@ -1,0 +1,61 @@
+{
+ "tagline": "kempinqlər və karvan dayanacaqları",
+ "singular": "Dayanacaq",
+ "fields": {
+  "tourism": "Növ",
+  "tents": "Çadırlar",
+  "caravans": "Karvanlar",
+  "drinking_water": "İçməli su",
+  "toilets": "Tualetlər",
+  "shower": "Duş",
+  "power_supply": "Elektrik təchizatı",
+  "fee": "Ödəniş",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "website": "Veb-sayt"
+ },
+ "reports": {
+  "ok": "✅ Fəaliyyət göstərir",
+  "full": "🈵 Hazırda doludur",
+  "closed": "⛔ Bağlıdır"
+ },
+ "landing": {
+  "headline": "Çadırımı harada qura bilərəm?",
+  "lead": "OpenStreetMap-dən Rumıniyadakı kempinqlər və karvan dayanacaqları, orada qeyd edilmiş imkanlarla.",
+  "cards": [
+   [
+    "🚿",
+    "İmkanlar",
+    "Su, duş və karvan üçün filtrlər, məlumat olduğu yerlərdə."
+   ],
+   [
+    "⛔",
+    "Bağlıdır, ya doludur?",
+    "Növbəti səyahətçiyə söz buraxın."
+   ]
+  ],
+  "faq": [
+   [
+    "Tətbiqdə yer ayıra bilərəmmi?",
+    "Xeyr. Zəng edin və ya göstərilibsə, kempinqin veb-saytına daxil olun."
+   ],
+   [
+    "Göstərilməyən hər şey qadağandırmı?",
+    "Xəritə başqa harada düşərgə sala biləcəyinizi demir. Yerli sakinlərdən soruşun."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kempinq sahəsi",
+  "caravan_site": "karvan sahəsi",
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "hot": "isti"
+ },
+ "filters": {
+  "rv": "🚐 Karvan sahələri",
+  "water": "🚰 İçməli su",
+  "shower": "🚿 Duş"
+ }
+}

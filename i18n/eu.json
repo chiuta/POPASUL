@@ -1,0 +1,61 @@
+{
+ "tagline": "kanpinak eta karabanentzako geralekuak",
+ "singular": "Geralekua",
+ "fields": {
+  "tourism": "Mota",
+  "tents": "Kanpin-dendak",
+  "caravans": "Karabanak",
+  "drinking_water": "Edateko ura",
+  "toilets": "Komunak",
+  "shower": "Dutxa",
+  "power_supply": "Argindarra",
+  "fee": "Sarrera-saria",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa",
+  "website": "Webgunea"
+ },
+ "reports": {
+  "ok": "✅ Martxan",
+  "full": "🈵 Orain beteta",
+  "closed": "⛔ Itxita"
+ },
+ "landing": {
+  "headline": "Non jar dezaket kanpin-denda?",
+  "lead": "Errumaniako kanpinak eta karabanentzako geralekuak OpenStreetMap-etik, bertan jasotako zerbitzuekin.",
+  "cards": [
+   [
+    "🚿",
+    "Zerbitzuak",
+    "Uraren, dutxen eta karabanen iragazkiak, datuak daudenean."
+   ],
+   [
+    "⛔",
+    "Itxita edo beteta?",
+    "Utzi ohar bat hurrengo bidaiariarentzat."
+   ]
+  ],
+  "faq": [
+   [
+    "Erreserba egin daiteke aplikazioan?",
+    "Ez. Deitu kanpinera edo bisitatu haren webgunea, zerrendatuta badago."
+   ],
+   [
+    "Erakusten ez den guztia debekatuta dago?",
+    "Mapak ez du esaten beste non kanpa dezakezun. Galdetu bertan."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kanpina",
+  "caravan_site": "karabanen gunea",
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "hot": "beroa"
+ },
+ "filters": {
+  "rv": "🚐 Karabanen guneak",
+  "water": "🚰 Edateko ura",
+  "shower": "🚿 Dutxa"
+ }
+}

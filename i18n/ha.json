@@ -1,0 +1,61 @@
+{
+ "tagline": "wuraren kafa tanti da tsayawar ayari",
+ "singular": "Wurin tsayawa",
+ "fields": {
+  "tourism": "Iri",
+  "tents": "Tantuna",
+  "caravans": "Motocin ayari",
+  "drinking_water": "Ruwan sha",
+  "toilets": "Banɗakuna",
+  "shower": "Wurin wanka",
+  "power_supply": "Wutar lantarki",
+  "fee": "Kuɗin shiga",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya",
+  "website": "Shafin yanar gizo"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "full": "🈵 Ya cika yanzu",
+  "closed": "⛔ A rufe"
+ },
+ "landing": {
+  "headline": "A ina zan kafa tantina?",
+  "lead": "Wuraren kafa tanti da tsayawar ayari a Romania daga OpenStreetMap, tare da kayan aikin da aka rubuta a can.",
+  "cards": [
+   [
+    "🚿",
+    "Kayan aiki",
+    "Matata na ruwa, wurin wanka da motocin ayari, inda akwai bayanai."
+   ],
+   [
+    "⛔",
+    "A rufe ko ya cika?",
+    "Bar wa matafiyi na gaba saƙo."
+   ]
+  ],
+  "faq": [
+   [
+    "Zan iya ajiye wuri ta manhajar?",
+    "A'a. Kira waya ko ka ziyarci shafin yanar gizon wurin, idan an lissafa shi."
+   ],
+   [
+    "Duk abin da ba a nuna ba an haramta shi?",
+    "Taswirar ba ta faɗar inda za ka iya kafa tanti a wani wuri. Tambayi mutanen yankin."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "wurin kafa tanti",
+  "caravan_site": "wurin motocin ayari",
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "hot": "mai zafi"
+ },
+ "filters": {
+  "rv": "🚐 Wuraren ayari",
+  "water": "🚰 Ruwan sha",
+  "shower": "🚿 Wurin wanka"
+ }
+}

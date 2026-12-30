@@ -1,0 +1,61 @@
+{
+ "tagline": "campings e áreas para caravanas",
+ "singular": "Parada",
+ "fields": {
+  "tourism": "Tipo",
+  "tents": "Tendas de campaña",
+  "caravans": "Caravanas",
+  "drinking_water": "Auga potable",
+  "toilets": "Aseos",
+  "shower": "Ducha",
+  "power_supply": "Toma de corrente",
+  "fee": "Entrada de pagamento",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "website": "Sitio web"
+ },
+ "reports": {
+  "ok": "✅ En funcionamento",
+  "full": "🈵 Completo agora",
+  "closed": "⛔ Pechado"
+ },
+ "landing": {
+  "headline": "Onde podo montar a tenda?",
+  "lead": "Campings e áreas para caravanas de Romanía segundo OpenStreetMap, cos servizos alí rexistrados.",
+  "cards": [
+   [
+    "🚿",
+    "Servizos",
+    "Filtros para auga, duchas e caravanas, onde existen datos."
+   ],
+   [
+    "⛔",
+    "Pechado ou completo?",
+    "Deixa un aviso para a seguinte persoa que viaxe."
+   ]
+  ],
+  "faq": [
+   [
+    "Podo reservar na aplicación?",
+    "Non. Chama ou visita o sitio web do camping, se figura."
+   ],
+   [
+    "Está prohibido todo o que non aparece?",
+    "O mapa non di onde podes acampar noutros lugares. Pregunta na zona."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "camping",
+  "caravan_site": "área para caravanas",
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "hot": "quente"
+ },
+ "filters": {
+  "rv": "🚐 Áreas para caravanas",
+  "water": "🚰 Auga potable",
+  "shower": "🚿 Ducha"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "Campingen a Stellplaze fir Wunnween",
+ "singular": "Stellplaz",
+ "fields": {
+  "tourism": "Typ",
+  "tents": "Zelter",
+  "caravans": "Wunnween",
+  "drinking_water": "Drénkwaasser",
+  "toilets": "Toiletten",
+  "shower": "Dusch",
+  "power_supply": "Stroumuschloss",
+  "fee": "Entrée",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ A Betrib",
+  "full": "🈵 Elo voll",
+  "closed": "⛔ Zou"
+ },
+ "landing": {
+  "headline": "Wou kann ech mäin Zelt opriichten?",
+  "lead": "Campingen a Stellplaze fir Wunnween a Rumänien aus OpenStreetMap, mat den Ariichtungen, déi do agedroe sinn.",
+  "cards": [
+   [
+    "🚿",
+    "Ariichtungen",
+    "Filtere fir Waasser, Duschen a Wunnween, wou et Date gëtt."
+   ],
+   [
+    "⛔",
+    "Zou oder voll?",
+    "Hannerloosst e Wuert fir deen nächste Reesenden."
+   ]
+  ],
+  "faq": [
+   [
+    "Kann ech an der App reservéieren?",
+    "Nee. Rufft un oder besicht de Website vum Camping, wann een ugi ass."
+   ],
+   [
+    "Ass alles, wat net gewise gëtt, verbueden?",
+    "D'Kaart seet net, wou Dir soss campe däerft. Frot op der Plaz no."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "Camping",
+  "caravan_site": "Stellplaz fir Wunnween",
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "hot": "waarm"
+ },
+ "filters": {
+  "rv": "🚐 Stellplaze fir Wunnween",
+  "water": "🚰 Drénkwaasser",
+  "shower": "🚿 Dusch"
+ }
+}

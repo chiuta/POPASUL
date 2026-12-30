@@ -1,0 +1,61 @@
+{
+ "tagline": "cihên konvedanê û rawestgehên karavanan",
+ "singular": "Rawestgeh",
+ "fields": {
+  "tourism": "Cure",
+  "tents": "Kon",
+  "caravans": "Karavan",
+  "drinking_water": "Ava vexwarinê",
+  "toilets": "Destşo",
+  "shower": "Serşok",
+  "power_supply": "Ceyran",
+  "fee": "Heqê ketinê",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon",
+  "website": "Malper"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "full": "🈵 Niha tije ye",
+  "closed": "⛔ Girtî"
+ },
+ "landing": {
+  "headline": "Ez li ku dikarim konê xwe vedim?",
+  "lead": "Cihên konvedanê û rawestgehên karavanan ên li Romanyayê ji OpenStreetMap, bi xizmetên ku li wir hatine tomarkirin.",
+  "cards": [
+   [
+    "🚿",
+    "Xizmet",
+    "Parzûnên ji bo av, serşok û karavanan, li cihên ku dane hene."
+   ],
+   [
+    "⛔",
+    "Girtî an tije?",
+    "Ji rêwiyê din re peyvekê bihêle."
+   ]
+  ],
+  "faq": [
+   [
+    "Ez dikarim di sepanê de cih veqetînim?",
+    "Na. Telefon bike an serî li malpera cihê konvedanê bide, heke hatibe nivîsandin."
+   ],
+   [
+    "Ma her tiştê ku nayê nîşandan qedexe ye?",
+    "Nexşe nabêje ka tu li cihên din li ku dikarî konê xwe vedî. Ji xelkê herêmê bipirse."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "cihê konvedanê",
+  "caravan_site": "cihê karavanan",
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "hot": "germ"
+ },
+ "filters": {
+  "rv": "🚐 Cihên karavanan",
+  "water": "🚰 Ava vexwarinê",
+  "shower": "🚿 Serşok"
+ }
+}

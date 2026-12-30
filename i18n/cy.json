@@ -1,0 +1,61 @@
+{
+ "tagline": "gwersylloedd a mannau aros i garafanau",
+ "singular": "Man aros",
+ "fields": {
+  "tourism": "Math",
+  "tents": "Pebyll",
+  "caravans": "Carafanau",
+  "drinking_water": "Dŵr yfed",
+  "toilets": "Toiledau",
+  "shower": "Cawod",
+  "power_supply": "Cyflenwad trydan",
+  "fee": "Tâl mynediad",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn",
+  "website": "Gwefan"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithredu",
+  "full": "🈵 Llawn nawr",
+  "closed": "⛔ Ar gau"
+ },
+ "landing": {
+  "headline": "Ble alla i godi fy mhabell?",
+  "lead": "Gwersylloedd a mannau aros i garafanau yn Rwmania o OpenStreetMap, gyda'r cyfleusterau a gofnodwyd yno.",
+  "cards": [
+   [
+    "🚿",
+    "Cyfleusterau",
+    "Hidlyddion ar gyfer dŵr, cawodydd a charafanau, lle mae data'n bodoli."
+   ],
+   [
+    "⛔",
+    "Ar gau neu'n llawn?",
+    "Gadewch air i'r teithiwr nesaf."
+   ]
+  ],
+  "faq": [
+   [
+    "Alla i archebu yn yr ap?",
+    "Na allwch. Ffoniwch neu ewch i wefan y gwersyll, os yw wedi'i rhestru."
+   ],
+   [
+    "Ydy popeth nas dangosir wedi'i wahardd?",
+    "Nid yw'r map yn dweud ble arall y cewch wersylla. Holwch yn lleol."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "gwersyll",
+  "caravan_site": "safle carafanau",
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "hot": "poeth"
+ },
+ "filters": {
+  "rv": "🚐 Safleoedd carafanau",
+  "water": "🚰 Dŵr yfed",
+  "shower": "🚿 Cawod"
+ }
+}
