@@ -1,0 +1,61 @@
+{
+ "tagline": "campings en camperplaatsen",
+ "singular": "Overnachtingsplek",
+ "fields": {
+  "tourism": "Type",
+  "tents": "Tenten",
+  "caravans": "Caravans",
+  "drinking_water": "Drinkwater",
+  "toilets": "Toiletten",
+  "shower": "Douche",
+  "power_supply": "Stroom",
+  "fee": "Toegangsprijs",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon",
+  "website": "Website"
+ },
+ "reports": {
+  "ok": "✅ In bedrijf",
+  "full": "🈵 Nu vol",
+  "closed": "⛔ Gesloten"
+ },
+ "landing": {
+  "headline": "Waar kan ik mijn tent opzetten?",
+  "lead": "Campings en camperplaatsen in Roemenië uit OpenStreetMap, met de daar vastgelegde voorzieningen.",
+  "cards": [
+   [
+    "🚿",
+    "Voorzieningen",
+    "Filters voor water, douches en caravans, waar gegevens bestaan."
+   ],
+   [
+    "⛔",
+    "Gesloten of vol?",
+    "Laat iets achter voor de volgende reiziger."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan ik in de app boeken?",
+    "Nee. Bel of bezoek de website van de camping, als die vermeld is."
+   ],
+   [
+    "Is alles wat niet getoond wordt verboden?",
+    "De kaart zegt niet waar je elders mag kamperen. Vraag het ter plaatse."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "camping",
+  "caravan_site": "camperplaats",
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "hot": "warm"
+ },
+ "filters": {
+  "rv": "🚐 Camperplaatsen",
+  "water": "🚰 Drinkwater",
+  "shower": "🚿 Douche"
+ }
+}

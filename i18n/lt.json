@@ -1,0 +1,61 @@
+{
+ "tagline": "stovyklavietės ir kemperių aikštelės",
+ "singular": "Sustojimo vieta",
+ "fields": {
+  "tourism": "Tipas",
+  "tents": "Palapinės",
+  "caravans": "Kemperiai",
+  "drinking_water": "Geriamasis vanduo",
+  "toilets": "Tualetai",
+  "shower": "Dušas",
+  "power_supply": "Elektra",
+  "fee": "Mokestis",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas",
+  "website": "Svetainė"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "full": "🈵 Dabar pilna",
+  "closed": "⛔ Uždaryta"
+ },
+ "landing": {
+  "headline": "Kur pasistatyti palapinę?",
+  "lead": "Stovyklavietės ir kemperių aikštelės Rumunijoje iš OpenStreetMap su ten įrašytais patogumais.",
+  "cards": [
+   [
+    "🚿",
+    "Patogumai",
+    "Vandens, dušų ir kemperių filtrai, kur yra duomenys."
+   ],
+   [
+    "⛔",
+    "Uždaryta ar pilna?",
+    "Palikite žinutę kitam keliautojui."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar galima rezervuoti programėlėje?",
+    "Ne. Skambinkite arba apsilankykite stovyklavietės svetainėje, jei ji nurodyta."
+   ],
+   [
+    "Ar visa, kas neparodyta, draudžiama?",
+    "Žemėlapis nenurodo, kur dar galima stovyklauti. Klauskite vietoje."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "stovyklavietė",
+  "caravan_site": "kemperių aikštelė",
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "hot": "šiltas"
+ },
+ "filters": {
+  "rv": "🚐 Kemperių aikštelės",
+  "water": "🚰 Geriamasis vanduo",
+  "shower": "🚿 Dušas"
+ }
+}

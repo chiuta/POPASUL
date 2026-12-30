@@ -1,0 +1,61 @@
+{
+ "tagline": "leirintäalueet ja matkaparkit",
+ "singular": "Pysähdyspaikka",
+ "fields": {
+  "tourism": "Tyyppi",
+  "tents": "Teltat",
+  "caravans": "Asuntovaunut",
+  "drinking_water": "Juomavesi",
+  "toilets": "WC:t",
+  "shower": "Suihku",
+  "power_supply": "Sähkö",
+  "fee": "Pääsymaksu",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin",
+  "website": "Verkkosivu"
+ },
+ "reports": {
+  "ok": "✅ Toiminnassa",
+  "full": "🈵 Nyt täynnä",
+  "closed": "⛔ Suljettu"
+ },
+ "landing": {
+  "headline": "Mihin voin pystyttää teltan?",
+  "lead": "Romanian leirintäalueet ja matkaparkit OpenStreetMapista sinne kirjattuine palveluineen.",
+  "cards": [
+   [
+    "🚿",
+    "Palvelut",
+    "Suodattimet vedelle, suihkuille ja asuntovaunuille, jos tietoja on."
+   ],
+   [
+    "⛔",
+    "Kiinni vai täynnä?",
+    "Jätä viesti seuraavalle matkailijalle."
+   ]
+  ],
+  "faq": [
+   [
+    "Voiko sovelluksessa varata?",
+    "Ei. Soita tai käy alueen verkkosivulla, jos se on mainittu."
+   ],
+   [
+    "Onko kaikki muu kiellettyä?",
+    "Kartta ei kerro, missä muualla saa leiriytyä. Kysy paikan päällä."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "leirintäalue",
+  "caravan_site": "matkaparkki",
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "hot": "lämmin"
+ },
+ "filters": {
+  "rv": "🚐 Matkaparkit",
+  "water": "🚰 Juomavesi",
+  "shower": "🚿 Suihku"
+ }
+}

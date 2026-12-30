@@ -1,0 +1,61 @@
+{
+ "tagline": "campingpladser og autocamperpladser",
+ "singular": "Overnatningssted",
+ "fields": {
+  "tourism": "Type",
+  "tents": "Telte",
+  "caravans": "Campingvogne",
+  "drinking_water": "Drikkevand",
+  "toilets": "Toiletter",
+  "shower": "Bad",
+  "power_supply": "Strøm",
+  "fee": "Entré",
+  "opening_hours": "Åbningstider",
+  "phone": "Telefon",
+  "website": "Hjemmeside"
+ },
+ "reports": {
+  "ok": "✅ I drift",
+  "full": "🈵 Fuldt nu",
+  "closed": "⛔ Lukket"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg slå teltet op?",
+  "lead": "Campingpladser og autocamperpladser i Rumænien fra OpenStreetMap med de registrerede faciliteter.",
+  "cards": [
+   [
+    "🚿",
+    "Faciliteter",
+    "Filtre for vand, bad og campingvogne, hvor data findes."
+   ],
+   [
+    "⛔",
+    "Lukket eller fuldt?",
+    "Læg en besked til den næste rejsende."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jeg booke i appen?",
+    "Nej. Ring, eller besøg pladsens hjemmeside, hvis den er angivet."
+   ],
+   [
+    "Er alt, der ikke vises, forbudt?",
+    "Kortet siger ikke, hvor man ellers må campere. Spørg lokalt."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "campingplads",
+  "caravan_site": "autocamperplads",
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "hot": "varmt"
+ },
+ "filters": {
+  "rv": "🚐 Autocamperpladser",
+  "water": "🚰 Drikkevand",
+  "shower": "🚿 Bad"
+ }
+}

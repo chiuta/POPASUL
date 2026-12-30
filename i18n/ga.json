@@ -1,0 +1,61 @@
+{
+ "tagline": "láithreáin champála agus stadanna carbhán",
+ "singular": "Stad",
+ "fields": {
+  "tourism": "Cineál",
+  "tents": "Pubaill",
+  "caravans": "Carbháin",
+  "drinking_water": "Uisce óil",
+  "toilets": "Leithris",
+  "shower": "Cithfholcadán",
+  "power_supply": "Leictreachas",
+  "fee": "Táille",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón",
+  "website": "Suíomh gréasáin"
+ },
+ "reports": {
+  "ok": "✅ Ag feidhmiú",
+  "full": "🈵 Lán anois",
+  "closed": "⛔ Dúnta"
+ },
+ "landing": {
+  "headline": "Cá bhféadfaidh mé mo phuball a chur suas?",
+  "lead": "Láithreáin champála agus stadanna carbhán sa Rómáin ó OpenStreetMap, leis na háiseanna atá taifeadta ansin.",
+  "cards": [
+   [
+    "🚿",
+    "Áiseanna",
+    "Scagairí d’uisce, cithfholcadáin agus carbháin, áit a bhfuil sonraí ann."
+   ],
+   [
+    "⛔",
+    "Dúnta nó lán?",
+    "Fág focal don chéad taistealaí eile."
+   ]
+  ],
+  "faq": [
+   [
+    "An féidir áirithint san aip?",
+    "Ní féidir. Cuir glaoch nó tabhair cuairt ar shuíomh an láithreáin, má tá sé luaite."
+   ],
+   [
+    "An bhfuil gach rud nach dtaispeántar toirmiscthe?",
+    "Ní deir an léarscáil cá bhféadfaidh tú campáil in áit eile. Fiafraigh go háitiúil."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "láithreán campála",
+  "caravan_site": "láithreán carbhán",
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "hot": "te"
+ },
+ "filters": {
+  "rv": "🚐 Láithreáin charbhán",
+  "water": "🚰 Uisce óil",
+  "shower": "🚿 Cithfholcadán"
+ }
+}

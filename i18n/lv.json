@@ -1,0 +1,61 @@
+{
+ "tagline": "kempingi un kemperu stāvvietas",
+ "singular": "Pieturvieta",
+ "fields": {
+  "tourism": "Tips",
+  "tents": "Teltis",
+  "caravans": "Treileri",
+  "drinking_water": "Dzeramais ūdens",
+  "toilets": "Tualetes",
+  "shower": "Duša",
+  "power_supply": "Elektrība",
+  "fee": "Ieejas maksa",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis",
+  "website": "Tīmekļa vietne"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "full": "🈵 Tagad pilns",
+  "closed": "⛔ Slēgts"
+ },
+ "landing": {
+  "headline": "Kur uzcelt telti?",
+  "lead": "Kempingi un kemperu stāvvietas Rumānijā no OpenStreetMap ar tur ierakstītajām ērtībām.",
+  "cards": [
+   [
+    "🚿",
+    "Ērtības",
+    "Filtri ūdenim, dušām un treileriem, ja dati ir."
+   ],
+   [
+    "⛔",
+    "Slēgts vai pilns?",
+    "Atstāj ziņu nākamajam ceļotājam."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai lietotnē var rezervēt?",
+    "Nē. Zvani vai apmeklē kempinga vietni, ja tā norādīta."
+   ],
+   [
+    "Vai viss neparādītais ir aizliegts?",
+    "Karte nepasaka, kur citur drīkst telšu. Pajautā uz vietas."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kempings",
+  "caravan_site": "kemperu stāvvieta",
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "hot": "silts"
+ },
+ "filters": {
+  "rv": "🚐 Kemperu stāvvietas",
+  "water": "🚰 Dzeramais ūdens",
+  "shower": "🚿 Duša"
+ }
+}

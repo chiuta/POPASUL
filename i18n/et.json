@@ -1,0 +1,61 @@
+{
+ "tagline": "telkimisalad ja karavaniparklad",
+ "singular": "Peatuspaik",
+ "fields": {
+  "tourism": "Tüüp",
+  "tents": "Telgid",
+  "caravans": "Karavanid",
+  "drinking_water": "Joogivesi",
+  "toilets": "Tualetid",
+  "shower": "Dušš",
+  "power_supply": "Elekter",
+  "fee": "Piletiraha",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon",
+  "website": "Veebileht"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "full": "🈵 Praegu täis",
+  "closed": "⛔ Suletud"
+ },
+ "landing": {
+  "headline": "Kuhu saab telgi püstitada?",
+  "lead": "Rumeenia telkimisalad ja karavaniparklad OpenStreetMapist koos seal märgitud võimalustega.",
+  "cards": [
+   [
+    "🚿",
+    "Võimalused",
+    "Filtrid vee, duši ja karavanide jaoks, kui andmed olemas."
+   ],
+   [
+    "⛔",
+    "Suletud või täis?",
+    "Jäta sõnum järgmisele rändurile."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas rakenduses saab broneerida?",
+    "Ei. Helista või vaata telkimisala veebilehte, kui see on märgitud."
+   ],
+   [
+    "Kas kõik näitamata on keelatud?",
+    "Kaart ei ütle, kus mujal tohib telkida. Küsi kohapeal."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "laagriplats",
+  "caravan_site": "karavaniplats",
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "hot": "soe"
+ },
+ "filters": {
+  "rv": "🚐 Karavaniplatsid",
+  "water": "🚰 Joogivesi",
+  "shower": "🚿 Dušš"
+ }
+}

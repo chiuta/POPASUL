@@ -1,0 +1,61 @@
+{
+ "tagline": "kampi in postajališča za avtodome",
+ "singular": "Postanek",
+ "fields": {
+  "tourism": "Vrsta",
+  "tents": "Šotori",
+  "caravans": "Počitniške prikolice",
+  "drinking_water": "Pitna voda",
+  "toilets": "Stranišča",
+  "shower": "Tuš",
+  "power_supply": "Elektrika",
+  "fee": "Vstopnina",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon",
+  "website": "Spletna stran"
+ },
+ "reports": {
+  "ok": "✅ Obratuje",
+  "full": "🈵 Zdaj polno",
+  "closed": "⛔ Zaprto"
+ },
+ "landing": {
+  "headline": "Kje lahko postavim šotor?",
+  "lead": "Kampi in postajališča za avtodome v Romuniji iz OpenStreetMap s tam zapisano opremo.",
+  "cards": [
+   [
+    "🚿",
+    "Oprema",
+    "Filtri za vodo, tuše in prikolice, kjer so podatki."
+   ],
+   [
+    "⛔",
+    "Zaprto ali polno?",
+    "Pustite sporočilo naslednjemu popotniku."
+   ]
+  ],
+  "faq": [
+   [
+    "Lahko rezerviram v aplikaciji?",
+    "Ne. Pokličite ali obiščite spletno stran kampa, če je navedena."
+   ],
+   [
+    "Je vse, česar ni, prepovedano?",
+    "Zemljevid ne pove, kje drugje smete kampirati. Vprašajte na kraju."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kamp",
+  "caravan_site": "postajališče za avtodome",
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "hot": "toplo"
+ },
+ "filters": {
+  "rv": "🚐 Za avtodome",
+  "water": "🚰 Pitna voda",
+  "shower": "🚿 Tuš"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "tagline": "campingplatser och ställplatser",
+ "singular": "Övernattningsplats",
+ "fields": {
+  "tourism": "Typ",
+  "tents": "Tält",
+  "caravans": "Husvagnar",
+  "drinking_water": "Dricksvatten",
+  "toilets": "Toaletter",
+  "shower": "Dusch",
+  "power_supply": "El",
+  "fee": "Avgift",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon",
+  "website": "Webbplats"
+ },
+ "reports": {
+  "ok": "✅ I drift",
+  "full": "🈵 Fullt nu",
+  "closed": "⛔ Stängt"
+ },
+ "landing": {
+  "headline": "Var kan jag slå upp tältet?",
+  "lead": "Campingar och ställplatser i Rumänien från OpenStreetMap, med de faciliteter som anges där.",
+  "cards": [
+   [
+    "🚿",
+    "Faciliteter",
+    "Filter för vatten, duschar och husvagnar, där data finns."
+   ],
+   [
+    "⛔",
+    "Stängt eller fullt?",
+    "Lämna ett ord till nästa resenär."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan jag boka i appen?",
+    "Nej. Ring eller besök campingens webbplats, om den anges."
+   ],
+   [
+    "Är allt som inte visas förbjudet?",
+    "Kartan säger inte var man annars får tälta. Fråga på orten."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "camping",
+  "caravan_site": "ställplats",
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "hot": "varmt"
+ },
+ "filters": {
+  "rv": "🚐 Ställplatser",
+  "water": "🚰 Dricksvatten",
+  "shower": "🚿 Dusch"
+ }
+}

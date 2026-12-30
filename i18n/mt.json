@@ -1,0 +1,61 @@
+{
+ "tagline": "kampijiet u postijiet għall-karavans",
+ "singular": "Waqfa",
+ "fields": {
+  "tourism": "Tip",
+  "tents": "Tined",
+  "caravans": "Karavans",
+  "drinking_water": "Ilma tax-xorb",
+  "toilets": "Tojlits",
+  "shower": "Doċċa",
+  "power_supply": "Dawl tal-elettriku",
+  "fee": "Dħul bi ħlas",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon",
+  "website": "Sit web"
+ },
+ "reports": {
+  "ok": "✅ Qed jopera",
+  "full": "🈵 Mimli issa",
+  "closed": "⛔ Magħluq"
+ },
+ "landing": {
+  "headline": "Fejn nista’ nwaqqaf it-tinda?",
+  "lead": "Kampijiet u postijiet għall-karavans fir-Rumanija minn OpenStreetMap, bil-faċilitajiet irreġistrati hemm.",
+  "cards": [
+   [
+    "🚿",
+    "Faċilitajiet",
+    "Filtri għall-ilma, doċċi u karavans, fejn teżisti d-data."
+   ],
+   [
+    "⛔",
+    "Magħluq jew mimli?",
+    "Ħalli kelma lill-vjaġġatur li jmiss."
+   ]
+  ],
+  "faq": [
+   [
+    "Nista’ nibbukkja fl-app?",
+    "Le. Ċempel jew żur is-sit tal-kamp, jekk elenkat."
+   ],
+   [
+    "Dak li ma jidhirx projbit?",
+    "Il-mappa ma tgħidx fejn tista’ tikkampja band’oħra. Staqsi lokalment."
+   ]
+  ]
+ },
+ "values": {
+  "camp_site": "kamp",
+  "caravan_site": "post għall-karavans",
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "hot": "sħun"
+ },
+ "filters": {
+  "rv": "🚐 Siti tal-karavans",
+  "water": "🚰 Ilma tax-xorb",
+  "shower": "🚿 Doċċa"
+ }
+}
